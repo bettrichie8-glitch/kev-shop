@@ -1,0 +1,93 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, Arial, sans-serif;
+  background: #121212;
+  color: #ffffff;
+}
+
+/* HEADER */
+header {
+  text-align: center;
+  padding: 20px;
+}
+
+header h1 {
+  margin: 0;
+  font-size: 26px;
+}
+
+header p {
+  font-size: 14px;
+  color: #bbbbbb;
+}
+
+.location {
+  color: #8bc34a;
+}
+
+/* SECTIONS */
+.box {
+  background: #1f1f1f;
+  margin: 15px;
+  padding: 15px;
+  border-radius: 14px;
+}
+
+.box h2 {
+  margin-top: 0;
+  text-align: center;
+}
+
+/* ITEMS */
+.item {
+  background: #2a2a2a;
+  padding: 12px;
+  margin-top: 10px;
+  border-radius: 10px;
+  display: flex;
+  justify-content: space-between;
+}
+
+.item span {
+  color: #4caf50;
+  font-weight: bold;
+}
+
+/* FORM */
+select, input {
+  width: 100%;
+  padding: 12px;
+  margin-top: 10px;
+  border-radius: 10px;
+  border: none;
+}
+
+button {
+  width: 100%;
+  margin-top: 15px;
+  padding: 14px;
+  background: #25d366;
+  color: white;
+  border: none;
+  border-radius: 30px;
+  font-size: 16px;
+}
+
+/* WHATSAPP FLOAT */
+.whatsapp {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background: #25d366;
+  padding: 12px;
+  border-radius: 50%;
+}
+
+.whatsapp img {
+  width: 28px;
+  height: 28px;
+}
